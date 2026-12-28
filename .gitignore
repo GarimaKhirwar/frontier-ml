@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+# Generated training artifacts
+checkpoints/
+runs/
+wandb/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+# Local data and outputs
+data/raw/
+outputs/
+.DS_Store
